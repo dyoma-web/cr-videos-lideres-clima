@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Videos animados · Formando Líderes Climáticos · Revisión</title>
+<link rel="stylesheet" href="comun/sitio.css?v=1">
+</head>
+<body>
+<header class="portada">
+  <div class="dentro">
+    <span class="rotulo">Revisión del equipo</span>
+    <h1>Videos animados · Formando Líderes Climáticos</h1>
+    <p>Tres videos de unos tres minutos, hechos a partir de los storyboards finales, con la narración de Carlos Méndez y los subtítulos integrados en la imagen. Para comentar, abra esta página con el enlace de revisión que recibió y haga clic sobre el momento del video que quiere señalar: el comentario guarda el segundo exacto.</p>
+  </div>
+  <svg class="ola" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 70, 480 10, 720 34 S 1200 64, 1440 26 L1440 70 L0 70 Z" fill="#eef7fb"/></svg>
+</header>
+
+<main>
+  <section class="video" id="video1">
+    <div class="cab"><span class="teja">1</span><div><p class="meta">Video 1 · 3:11 · versión 4 del 17 de diciembre de 2026</p><h2>Navegando entre aguas</h2></div></div>
+    <p class="nota">Maní presenta de dónde viene el agua: el ciclo del agua, quién la capta y la distribuye, la cuenca y sus tres partes, la humedad entre dos mares y lo que la amenaza. Es una versión para revisión: todavía no incluye el saludo animado de Maní.</p>
+    <ul class="cambios">
+      <li>Las escenas con Maní en el mar tienen el fondo completo y a Maní en una capa propia: ni el personaje ni el paisaje se deforman.</li>
+      <li>En el ciclo del agua se ilumina un solo proceso a la vez, en el momento en que la voz lo nombra.</li>
+      <li>El agua, las nubes, la lluvia y las burbujas se mueven como capas de luz sobre la ilustración.</li>
+    </ul>
+    <iframe id="video-1" src="video_1/index.html" title="Video 1 · Navegando entre aguas" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  </section>
+
+  <section class="pendiente"><span class="teja">2</span><div><h2>Video 2</h2><p>En producción. Se publicará en esta misma página.</p></div></section>
+  <section class="pendiente"><span class="teja">3</span><div><h2>Video 3 · Líderes ambientales en acción</h2><p>En producción. Se publicará en esta misma página.</p></div></section>
+</main>
+
+<footer class="pie"><p><b>Formando Líderes Climáticos</b> · MEP – UNICEF Costa Rica</p></footer>
+
+<script>
+  // Modo revisión (comentarios en vivo) sobre el hub compartido. Se activa con ?revision=CODIGO.
+  // La clave es pública por diseño: el acceso lo controla el código de sesión, que no está en este archivo.
+  window.RV_REVIEW = {
+    url: 'https://ltdalwjcsfkjlmuxhlcy.supabase.co',
+    key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx0ZGFsd2pjc2ZramxtdXhobGN5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIwNzIwMzIsImV4cCI6MjEwNzY0ODAzMn0.yJmrCJyB361EsYVmhYfO0u8m7e_Vuk79TVHvesQKS94',
+    site: 'cr-videos-lideres-clima',
+    name: 'Videos animados · Formando Líderes Climáticos',
+    csv: 'https://ltdalwjcsfkjlmuxhlcy.supabase.co/functions/v1/rv-csv',
+    css: 'comun/revision/css/review.css',
+    kinds: ['gusta', 'no_gusta', 'falta', 'corregir', 'pregunta', 'idea'],
+    accent: '#f6c210',
+    font: "'Kanit', sans-serif",
+    trato: 'usted',            // Costa Rica: siempre de usted
+    locale: 'es-CR',
+    scope: '.video',           // solo se comentan los videos
+    media: '#video-1',         // el video guarda el segundo de cada comentario
+    deleteAny: true
+  };
+</script>
+<script src="comun/revision/js/review.js" defer></script>
+</body>
+</html>

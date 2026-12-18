@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Video 1 · Navegando entre aguas</title>
+<link rel="stylesheet" href="../comun/base.css?v=1">
+<style>#btn-subs{display:none}#controles{grid-template-columns:auto auto 1fr auto}</style>
+</head>
+<body>
+<!-- Reproduce el MP4 renderizado (subtítulos quemados). Dentro de un iframe habla con el modo revisión del hub. -->
+<div id="marco"><div id="escenario"></div></div>
+<div id="controles">
+  <button id="btn-play" type="button">▶ Reproducir</button>
+  <span id="tiempo">0:00 / 3:11</span>
+  <div id="pista"><input id="barra" type="range" min="0" value="0" aria-label="Posición del video"><div id="capitulos"></div></div>
+  <button id="btn-subs" type="button">Subtítulos</button>
+  <button id="btn-pantalla" type="button">Pantalla completa</button>
+</div>
+<script src="../comun/motor.js?v=1"></script>
+<script src="planos.js?v=1"></script>
+<script>
+  Motor.iniciar({
+    video: 'video.mp4?v=4', portada: 'portada.jpg?v=4',
+    duracion: window.PLANOS.duracion,
+    escenas: window.PLANOS.capitulos,
+    planos: window.PLANOS.cuadros,
+    subtitulos: []
+  });
+</script>
+</body>
+</html>
